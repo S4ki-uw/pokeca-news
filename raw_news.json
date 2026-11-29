@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-11-28T20:46:34.118Z",
+    "collectedAt": "2026-11-29T03:35:14.515Z",
     "total": 56,
     "newCount": 32,
     "perSource": {
@@ -63,6 +63,17 @@
       "publishedAt": "2026-11-27",
       "category": "大会",
       "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-11-27-716pw4",
+      "title": "【ポケカ】メガルカリオZex環境デッキレシピまとめ",
+      "url": "https://pokekameshi.com/mega-lucario-z-ex/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-11-27",
+      "category": "環境",
+      "officialLabel": null,
       "isNew": true
     },
     {
@@ -223,17 +234,6 @@
       "id": "pokekameshi.com-2026-11-15-1j7i0",
       "title": "【ジュニア】シティリーグ2026/11/15(日)開催分 優勝＆入賞デッキまとめ",
       "url": "https://pokekameshi.com/cityleague20261115j/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-waa2ya",
-      "title": "【シニア】シティリーグ2026/11/15(日)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261115s/",
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-11-15",
