@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-11-29T03:35:14.515Z",
+    "collectedAt": "2026-11-29T11:07:24.040Z",
     "total": 56,
-    "newCount": 32,
+    "newCount": 33,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "premium.gamepedia.jp-2026-11-29-7di3lz",
+      "title": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付中｜ポケモンカード福袋の予約・発売日・中身",
+      "url": "https://premium.gamepedia.jp/pokeca/archives/26634",
+      "source": "攻略大百科（ポケカ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-11-29",
+      "category": "新商品",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-11-28-wrsx8r",
       "title": "【ポケカ】2026/11/28 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -614,17 +625,6 @@
       "category": "大会",
       "officialLabel": "イベント",
       "isNew": true
-    },
-    {
-      "id": "premium.gamepedia.jp-2026-10-02-8tn4fm",
-      "title": "【ポケカ】MUR高額カードランキング｜買取価格・収録パックまとめ【ポケモンカード】",
-      "url": "https://premium.gamepedia.jp/pokeca/archives/25741",
-      "source": "攻略大百科（ポケカ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-10-02",
-      "category": "相場",
-      "officialLabel": null,
-      "isNew": false
     }
   ]
 }
