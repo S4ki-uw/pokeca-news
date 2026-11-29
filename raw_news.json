@@ -1,11 +1,11 @@
 {
   "meta": {
-    "collectedAt": "2026-11-29T11:07:24.040Z",
-    "total": 56,
-    "newCount": 33,
+    "collectedAt": "2026-11-29T21:10:38.365Z",
+    "total": 46,
+    "newCount": 28,
     "perSource": {
       "ポケモンカード公式": 40,
-      "ポケカ飯（大会・優勝デッキ）": 10,
+      "ポケカ飯（大会・優勝デッキ）": "取得失敗: fetch failed",
       "攻略大百科（ポケカ）": 10
     }
   },
@@ -18,28 +18,6 @@
       "sourceReliability": 3,
       "publishedAt": "2026-11-29",
       "category": "新商品",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-28-wrsx8r",
-      "title": "【ポケカ】2026/11/28 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261128/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-28",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-28-qsnk1g",
-      "title": "【ポケカ】2026/11/27 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261127/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-28",
-      "category": "大会",
       "officialLabel": null,
       "isNew": true
     },
@@ -75,50 +53,6 @@
       "category": "大会",
       "officialLabel": "イベント",
       "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-27-716pw4",
-      "title": "【ポケカ】メガルカリオZex環境デッキレシピまとめ",
-      "url": "https://pokekameshi.com/mega-lucario-z-ex/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-27",
-      "category": "環境",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-23-vqzu3n",
-      "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027 千葉【ジュニアリーグ】",
-      "url": "https://pokekameshi.com/cl2027chiba-junior/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-23",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-23-cebymt",
-      "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027 千葉【シニアリーグ】",
-      "url": "https://pokekameshi.com/cl2027chiba-senior/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-23",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-23-4ewuul",
-      "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027千葉【マスターリーグ】",
-      "url": "https://pokekameshi.com/cl2027chiba/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-23",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
     },
     {
       "id": "premium.gamepedia.jp-2026-11-21-svj60",
@@ -207,50 +141,6 @@
       "category": "新商品",
       "officialLabel": null,
       "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-17-2fuch9",
-      "title": "シティリーグnote記事まとめ【30thCELEBRATION環境】",
-      "url": "https://pokekameshi.com/cityleague2027m6a-note/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-17",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-stejuq",
-      "title": "【Tier表】ポケカ環境デッキレシピランキング！！【30th CELEBRATION環境最新版】",
-      "url": "https://pokekameshi.com/strongestdeck-tire/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "環境",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-bfnqns",
-      "title": "【シティリーグ】2026/11/15(日)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261115/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-1j7i0",
-      "title": "【ジュニア】シティリーグ2026/11/15(日)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261115j/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
     },
     {
       "id": "pc-2026-11-13-n6wn4d",
