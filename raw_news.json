@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-01T03:36:25.307Z",
+    "collectedAt": "2026-12-01T20:01:07.322Z",
     "total": 56,
-    "newCount": 34,
+    "newCount": 35,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-01-4kefch",
+      "title": "【ポケカ】2026/12/01 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261201/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-01",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-11-30-hrx4r0",
       "title": "【ポケカ】2026/11/30 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -240,17 +251,6 @@
       "category": "大会",
       "officialLabel": null,
       "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-stejuq",
-      "title": "【Tier表】ポケカ環境デッキレシピランキング！！【30th CELEBRATION環境最新版】",
-      "url": "https://pokekameshi.com/strongestdeck-tire/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "環境",
-      "officialLabel": null,
-      "isNew": false
     },
     {
       "id": "pc-2026-11-13-n6wn4d",
