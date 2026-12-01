@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-11-30T04:02:13.677Z",
+    "collectedAt": "2026-12-01T03:36:25.307Z",
     "total": 56,
-    "newCount": 33,
+    "newCount": 34,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-11-30-hrx4r0",
+      "title": "【ポケカ】2026/11/30 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261130/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-11-30",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-11-30-lb5cju",
       "title": "【ポケカ】2026/11/29 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -238,17 +249,6 @@
       "sourceReliability": 3,
       "publishedAt": "2026-11-15",
       "category": "環境",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-15-bfnqns",
-      "title": "【シティリーグ】2026/11/15(日)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261115/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-15",
-      "category": "大会",
       "officialLabel": null,
       "isNew": false
     },
