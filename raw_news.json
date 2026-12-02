@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-01T20:01:07.322Z",
+    "collectedAt": "2026-12-02T18:03:23.442Z",
     "total": 56,
     "newCount": 35,
     "perSource": {
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-03-6w95cg",
+      "title": "【ポケカ】2026/12/02 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261202/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-03",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-01-4kefch",
       "title": "【ポケカ】2026/12/01 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -240,17 +251,6 @@
       "category": "新商品",
       "officialLabel": null,
       "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-17-2fuch9",
-      "title": "シティリーグnote記事まとめ【30thCELEBRATION環境】",
-      "url": "https://pokekameshi.com/cityleague2027m6a-note/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-17",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
     },
     {
       "id": "pc-2026-11-13-n6wn4d",
