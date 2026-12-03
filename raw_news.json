@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-03T15:40:16.086Z",
+    "collectedAt": "2026-12-03T22:01:54.491Z",
     "total": 55,
-    "newCount": 35,
+    "newCount": 36,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-04-icwq1d",
+      "title": "【ポケカ】2026/12/03 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261203/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-04",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-03-6w95cg",
       "title": "【ポケカ】2026/12/02 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -157,17 +168,6 @@
       "id": "pokekameshi.com-2026-11-23-cebymt",
       "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027 千葉【シニアリーグ】",
       "url": "https://pokekameshi.com/cl2027chiba-senior/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-23",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
-    },
-    {
-      "id": "pokekameshi.com-2026-11-23-4ewuul",
-      "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027千葉【マスターリーグ】",
-      "url": "https://pokekameshi.com/cl2027chiba/",
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-11-23",
