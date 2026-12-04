@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-03T22:01:54.491Z",
-    "total": 55,
-    "newCount": 36,
+    "collectedAt": "2026-12-04T11:28:38.971Z",
+    "total": 56,
+    "newCount": 37,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pc-000012",
+      "title": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
+      "url": "https://www.pokemon-card.com/info/000012.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-04",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-04-icwq1d",
       "title": "【ポケカ】2026/12/03 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
