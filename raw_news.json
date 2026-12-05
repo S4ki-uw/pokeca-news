@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-04T21:23:25.441Z",
+    "collectedAt": "2026-12-05T04:09:36.720Z",
     "total": 56,
-    "newCount": 38,
+    "newCount": 39,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-05-e0ld0s",
+      "title": "みんな、プレイマット何枚持ってる？",
+      "url": "https://pokekameshi.com/playmat-survey/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-05",
+      "category": "環境",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pc-000012",
       "title": "「Pokémon Team Masters 2027 in SEOUL」デッキ登録について",
@@ -174,17 +185,6 @@
       "category": "環境",
       "officialLabel": null,
       "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-23-vqzu3n",
-      "title": "【CL千葉】優勝・上位入賞デッキレシピまとめ｜チャンピオンズリーグ2027 千葉【ジュニアリーグ】",
-      "url": "https://pokekameshi.com/cl2027chiba-junior/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-23",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": false
     },
     {
       "id": "premium.gamepedia.jp-2026-11-21-svj60",
