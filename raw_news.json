@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-05T04:09:36.720Z",
+    "collectedAt": "2026-12-05T11:15:46.253Z",
     "total": 56,
     "newCount": 39,
     "perSource": {
@@ -10,6 +10,39 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-05-fhtfem",
+      "title": "【シティリーグ】2026/12/05(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261205/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-05",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-05-40mh8u",
+      "title": "【ジュニア】シティリーグ2026/12/05(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261205j/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-05",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-05-yooaa0",
+      "title": "【シニア】シティリーグ2026/12/05(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261205s/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-05",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-05-e0ld0s",
       "title": "みんな、プレイマット何枚持ってる？",
@@ -121,28 +154,6 @@
       "isNew": true
     },
     {
-      "id": "pokekameshi.com-2026-11-28-wrsx8r",
-      "title": "【ポケカ】2026/11/28 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261128/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-28",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-28-qsnk1g",
-      "title": "【ポケカ】2026/11/27 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261127/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-28",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
       "id": "pc-005783",
       "title": "拡張パック「ハドウシーカー」のカードを使ったデッキレシピを公開！",
       "url": "https://www.pokemon-card.com/info/005783.html",
@@ -173,17 +184,6 @@
       "publishedAt": "2026-11-27",
       "category": "大会",
       "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-11-27-716pw4",
-      "title": "【ポケカ】メガルカリオZex環境デッキレシピまとめ",
-      "url": "https://pokekameshi.com/mega-lucario-z-ex/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-11-27",
-      "category": "環境",
-      "officialLabel": null,
       "isNew": true
     },
     {
