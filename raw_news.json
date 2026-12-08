@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-08T13:44:30.817Z",
-    "total": 57,
-    "newCount": 41,
+    "collectedAt": "2026-12-08T23:55:49.693Z",
+    "total": 55,
+    "newCount": 39,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -614,28 +614,6 @@
       "category": "新カード",
       "officialLabel": "イベント",
       "isNew": false
-    },
-    {
-      "id": "pc-005666",
-      "title": "「チャンピオンズリーグ2027 千葉」2026年11月22日（日）～23日（月・祝）開催！",
-      "url": "https://www.pokemon-card.com/info/005666.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-09",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-2026-10-09-v2impo",
-      "title": "「30th CELEBRATION スクランブルバトル」パスの追加応募受付開始！",
-      "url": "https://www.pokemon-card.com/ https://www.30th.pokemon-card.com/event/30thevent/entry",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-09",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
     }
   ]
 }
