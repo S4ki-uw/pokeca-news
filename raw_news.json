@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-10T17:23:08.402Z",
-    "total": 55,
-    "newCount": 39,
+    "collectedAt": "2026-12-11T06:25:50.761Z",
+    "total": 57,
+    "newCount": 41,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,39 @@
     }
   },
   "items": [
+    {
+      "id": "pc-005816",
+      "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！",
+      "url": "https://www.pokemon-card.com/info/005816.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-11",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pc-005740",
+      "title": "無料シャトルバスとサイトイベントについて",
+      "url": "https://www.pokemon-card.com/info/005740.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-11",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pc-005559",
+      "title": "「ここからデビュー！はじめてポケカ体験会」開催！",
+      "url": "https://www.pokemon-card.com/info/005559.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-11",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-10-fubggj",
       "title": "【ポケカ】2026/12/10 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -267,17 +300,6 @@
       "id": "pc-2026-11-20-6yd74p",
       "title": "POKÉMON CARD LOUNGEで「チャンピオンズリーグ2027 千葉」を観戦しよう！",
       "url": "https://shibuyatsutaya.tsite.jp/article/2790.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-11-20",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-005559",
-      "title": "「ここからデビュー！はじめてポケカ体験会」開催！",
-      "url": "https://www.pokemon-card.com/info/005559.html",
       "source": "ポケモンカード公式",
       "sourceReliability": 5,
       "publishedAt": "2026-11-20",
