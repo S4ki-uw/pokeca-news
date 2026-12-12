@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-11T18:46:08.624Z",
+    "collectedAt": "2026-12-12T12:13:47.328Z",
     "total": 57,
     "newCount": 41,
     "perSource": {
@@ -10,6 +10,28 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-12-v4avym",
+      "title": "【ジュニア】シティリーグ2026/12/12(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261212j/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-12",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-12-jn3xsu",
+      "title": "【シティリーグ】2026/12/12(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261212/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-12",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-12-4dnvrm",
       "title": "【ポケカ】2026/12/11 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -138,28 +160,6 @@
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-12-08",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-07-rcmzdw",
-      "title": "【ポケカ】2026/12/06 自主大会・ジムバトルの優勝・入賞デッキまとめ",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261206/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-07",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-07-h6atoz",
-      "title": "【シティリーグ】2026/12/07(月)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261207/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-07",
       "category": "大会",
       "officialLabel": null,
       "isNew": true
