@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-12T17:27:55.443Z",
+    "collectedAt": "2026-12-13T09:56:21.253Z",
     "total": 57,
     "newCount": 41,
     "perSource": {
@@ -10,6 +10,39 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-13-5qbhgr",
+      "title": "【ジュニア】シティリーグ2026/12/13(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261213j/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-13",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-13-h7ifmj",
+      "title": "【シティリーグ】2026/12/13(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261213/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-13",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-13-wyza23",
+      "title": "【シニア】シティリーグ2026/12/13(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261213s/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-13",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-12-jn3xsu",
       "title": "【シティリーグ】2026/12/12(土)開催分 優勝＆入賞デッキまとめ",
@@ -25,6 +58,17 @@
       "id": "pokekameshi.com-2026-12-12-v4avym",
       "title": "【ジュニア】シティリーグ2026/12/12(土)開催分 優勝＆入賞デッキまとめ",
       "url": "https://pokekameshi.com/cityleague20261212j/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-12",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-12-17ieho",
+      "title": "【シニア】シティリーグ2026/12/12(土)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261212s/",
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-12-12",
@@ -110,28 +154,6 @@
       "isNew": true
     },
     {
-      "id": "pokekameshi.com-2026-12-10-g3q47r",
-      "title": "【ポケカ】2026/12/09 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261209/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-10",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-09-w7259h",
-      "title": "【シティリーグ】2026/12/09(水)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261209/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-09",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
       "id": "pc-2026-12-08-1x75k",
       "title": "映画「ポケモン：ワイルドカード」2027年夏公開！",
       "url": "https://youtu.be/-lCv2ZLDIzg ",
@@ -140,28 +162,6 @@
       "publishedAt": "2026-12-08",
       "category": "新カード",
       "officialLabel": "その他",
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-08-jclltb",
-      "title": "【シティリーグ】2026/12/08(火)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261208/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-08",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-08-6tl163",
-      "title": "【ポケカ】2026/12/07 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261207/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-08",
-      "category": "大会",
-      "officialLabel": null,
       "isNew": true
     },
     {
