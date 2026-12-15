@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-15T10:36:16.433Z",
-    "total": 57,
-    "newCount": 41,
+    "collectedAt": "2026-12-15T16:33:00.989Z",
+    "total": 52,
+    "newCount": 39,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -581,61 +581,6 @@
       "category": "新商品",
       "officialLabel": null,
       "isNew": true
-    },
-    {
-      "id": "pc-000007",
-      "title": "「Pokémon Team Masters」にSPECIAL TEAMの参戦が決定！",
-      "url": "https://www.pokemon-card.com/info/000007.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-16",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-2026-10-16-mn6qlo",
-      "title": "「スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー」が11月13日（金）に発売！",
-      "url": "https://www.pokemon-card.com/products/mega/mg.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-16",
-      "category": "新商品",
-      "officialLabel": "商品",
-      "isNew": false
-    },
-    {
-      "id": "pc-005701",
-      "title": "【公式】ポケモンカードチャンネルでポケモンカードゲーム 30周年記念映像を配信！",
-      "url": "https://www.pokemon-card.com/info/005701.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-16",
-      "category": "その他",
-      "officialLabel": "その他",
-      "isNew": false
-    },
-    {
-      "id": "pc-2026-10-16-ipi8nm",
-      "title": "「みんなのポケモンカードユニバース」公開！",
-      "url": "https://www.30tharchive.pokemon-card.com",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-16",
-      "category": "新カード",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-005705",
-      "title": "プロモカードパック第6弾、公開！",
-      "url": "https://www.pokemon-card.com/info/005705.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-16",
-      "category": "新カード",
-      "officialLabel": "イベント",
-      "isNew": false
     }
   ]
 }
