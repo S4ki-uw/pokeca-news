@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-17T08:58:55.148Z",
-    "total": 52,
-    "newCount": 39,
+    "collectedAt": "2026-12-18T08:56:36.388Z",
+    "total": 56,
+    "newCount": 43,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,72 @@
     }
   },
   "items": [
+    {
+      "id": "pc-000011",
+      "title": "「Pokémon Team Masters 2027 in SEOUL」サイドイベントについて",
+      "url": "https://www.pokemon-card.com/info/000011.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-18",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pc-2026-12-18-4us2ke",
+      "title": "ポケカABC頂上決戦！",
+      "url": "https://ptcg-abc.pokemon.co.jp/",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-18",
+      "category": "その他",
+      "officialLabel": "その他",
+      "isNew": true
+    },
+    {
+      "id": "pc-005815",
+      "title": "ポケカチャンネルメンバーがオススメする2026年投稿の動画を紹介！",
+      "url": "https://www.pokemon-card.com/info/005815.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-18",
+      "category": "その他",
+      "officialLabel": "コラム",
+      "isNew": true
+    },
+    {
+      "id": "pc-004753",
+      "title": "ポケモンカードストア、新店登場！",
+      "url": "https://www.pokemon-card.com/info/004753.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-18",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pc-005819",
+      "title": "「みんなのポケモンカードユニバース」公開終了について",
+      "url": "https://www.pokemon-card.com/info/005819.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-18",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-18-6muhl8",
+      "title": "【ポケカ】2026/12/17 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261217/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-18",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-17-i1lxzo",
       "title": "【シティリーグ】2026/12/17(木)開催分 優勝＆入賞デッキまとめ",
@@ -105,17 +171,6 @@
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-12-14",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-13-5qbhgr",
-      "title": "【ジュニア】シティリーグ2026/12/13(日)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261213j/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-13",
       "category": "大会",
       "officialLabel": null,
       "isNew": true
@@ -498,17 +553,6 @@
       "id": "pc-005740",
       "title": "「ポケモンカードゲーム スクランブルバトル 香川」開催！",
       "url": "https://www.pokemon-card.com/info/005740.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-30",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-004753",
-      "title": "ポケモンカードストア、新店登場！",
-      "url": "https://www.pokemon-card.com/info/004753.html",
       "source": "ポケモンカード公式",
       "sourceReliability": 5,
       "publishedAt": "2026-10-30",
