@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-20T01:44:22.584Z",
+    "collectedAt": "2026-12-20T08:48:10.040Z",
     "total": 56,
     "newCount": 43,
     "perSource": {
@@ -10,6 +10,61 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-20-telvqp",
+      "title": "【ジュニア】シティリーグ2026/12/20(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261220j/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-20",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-20-hxexkx",
+      "title": "【シティリーグ】2026/12/20(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261220/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-20",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-20-2x7epl",
+      "title": "【シニア】シティリーグ2026/12/20(日)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261220s/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-20",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-20-wbrfjp",
+      "title": "【ポケカ】ボムドラパルトの優勝・入賞デッキレシピ",
+      "url": "https://pokekameshi.com/dorapultex-bomb/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-20",
+      "category": "環境",
+      "officialLabel": null,
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-20-9duljn",
+      "title": "【ポケカ】ハンマードラパルトの優勝・入賞デッキレシピ",
+      "url": "https://pokekameshi.com/dorapultex-hammer/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-20",
+      "category": "環境",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-20-yijyu1",
       "title": "【ポケカ】2026/12/19 ジムバトル・自主大会優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -58,17 +113,6 @@
       "id": "pokekameshi.com-2026-12-19-4tt33p",
       "title": "【ポケカ】2026/12/18 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
       "url": "https://pokekameshi.com/pokemontaikaiwin20261218/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-19",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-19-nj47hm",
-      "title": "【シティリーグ】2026/12/18(金)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261218/",
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-12-19",
@@ -129,50 +173,6 @@
       "publishedAt": "2026-12-18",
       "category": "大会",
       "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-18-6muhl8",
-      "title": "【ポケカ】2026/12/17 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261217/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-18",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-17-i1lxzo",
-      "title": "【シティリーグ】2026/12/17(木)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261217/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-17",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-17-i3i2a5",
-      "title": "【ポケカ】2026/12/16 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
-      "url": "https://pokekameshi.com/pokemontaikaiwin20261216/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-17",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-16-2xv7xz",
-      "title": "【シティリーグ】2026/12/16(水)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261216/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-16",
-      "category": "大会",
-      "officialLabel": null,
       "isNew": true
     },
     {
