@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-23T03:11:15.224Z",
+    "collectedAt": "2026-12-23T19:29:03.647Z",
     "total": 51,
     "newCount": 40,
     "perSource": {
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-23-wybgtp",
+      "title": "【シティリーグ】2026/12/23(水)開催分 優勝＆入賞デッキまとめ",
+      "url": "https://pokekameshi.com/cityleague20261223/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-23",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-23-79q8i6",
       "title": "【ポケカ】2026/12/22 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -106,17 +117,6 @@
       "sourceReliability": 3,
       "publishedAt": "2026-12-20",
       "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-20-wbrfjp",
-      "title": "【ポケカ】ボムドラパルトの優勝・入賞デッキレシピ",
-      "url": "https://pokekameshi.com/dorapultex-bomb/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-20",
-      "category": "環境",
       "officialLabel": null,
       "isNew": true
     },
