@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-25T02:56:10.978Z",
-    "total": 51,
-    "newCount": 40,
+    "collectedAt": "2026-12-25T09:37:23.761Z",
+    "total": 53,
+    "newCount": 42,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -10,6 +10,39 @@
     }
   },
   "items": [
+    {
+      "id": "pc-005787",
+      "title": "「チャンピオンズリーグ2027 宮城」 2027年2月12日（金）～14日（日）開催！",
+      "url": "https://www.pokemon-card.com/info/005787.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-25",
+      "category": "大会",
+      "officialLabel": "イベント",
+      "isNew": true
+    },
+    {
+      "id": "pc-005827",
+      "title": "年末年始のサービス提供について",
+      "url": "https://www.pokemon-card.com/info/005827.html",
+      "source": "ポケモンカード公式",
+      "sourceReliability": 5,
+      "publishedAt": "2026-12-25",
+      "category": "その他",
+      "officialLabel": "その他",
+      "isNew": true
+    },
+    {
+      "id": "pokekameshi.com-2026-12-25-u71dw0",
+      "title": "【ポケカ】2026/12/24 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261224/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-25",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "pokekameshi.com-2026-12-25-iqdt73",
       "title": "【ポケカ】2026/12/23 ジムバトル優勝・注目デッキまとめ【ハドウシーカー環境】",
@@ -106,17 +139,6 @@
       "sourceReliability": 3,
       "publishedAt": "2026-12-21",
       "category": "環境",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-21-hxk597",
-      "title": "【シティリーグ】2026/12/21(月)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261221/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-21",
-      "category": "大会",
       "officialLabel": null,
       "isNew": true
     },
