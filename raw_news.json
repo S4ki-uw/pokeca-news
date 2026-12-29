@@ -1,8 +1,8 @@
 {
   "meta": {
-    "collectedAt": "2026-12-29T10:09:02.395Z",
-    "total": 52,
-    "newCount": 42,
+    "collectedAt": "2026-12-29T20:38:58.243Z",
+    "total": 49,
+    "newCount": 40,
     "perSource": {
       "ポケモンカード公式": 40,
       "ポケカ飯（大会・優勝デッキ）": 10,
@@ -547,39 +547,6 @@
       "publishedAt": "2026-11-06",
       "category": "新商品",
       "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pc-005738",
-      "title": "「チャンピオンズリーグ2027 千葉」ジュニアリーグの追加エントリーについて",
-      "url": "https://www.pokemon-card.com/info/005738.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-30",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": true
-    },
-    {
-      "id": "pc-005737",
-      "title": "「シティリーグ2027 シーズン2」がポケモンカードジムでスタート！",
-      "url": "https://www.pokemon-card.com/info/005737.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-30",
-      "category": "大会",
-      "officialLabel": "イベント",
-      "isNew": false
-    },
-    {
-      "id": "pc-005740",
-      "title": "「ポケモンカードゲーム スクランブルバトル 香川」開催！",
-      "url": "https://www.pokemon-card.com/info/005740.html",
-      "source": "ポケモンカード公式",
-      "sourceReliability": 5,
-      "publishedAt": "2026-10-30",
-      "category": "大会",
-      "officialLabel": "イベント",
       "isNew": true
     }
   ]
