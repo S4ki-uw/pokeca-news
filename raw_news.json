@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-12-30T20:05:00.062Z",
+    "collectedAt": "2026-12-31T09:55:21.921Z",
     "total": 50,
     "newCount": 41,
     "perSource": {
@@ -10,6 +10,17 @@
     }
   },
   "items": [
+    {
+      "id": "pokekameshi.com-2026-12-31-w8i6bw",
+      "title": "【ポケカ】2026/12/30 ジムバトル・自主大会 優勝・注目デッキまとめ【ハドウシーカー環境】",
+      "url": "https://pokekameshi.com/pokemontaikaiwin20261230/",
+      "source": "ポケカ飯（大会・優勝デッキ）",
+      "sourceReliability": 3,
+      "publishedAt": "2026-12-31",
+      "category": "大会",
+      "officialLabel": null,
+      "isNew": true
+    },
     {
       "id": "premium.gamepedia.jp-2026-12-31-d4onrw",
       "title": "【2027年】ネットオリパ福袋のおすすめまとめ｜1月8日まで開催の年末年始・新春オリパを締切順に紹介【ポケカ】【ポケモンカード】",
@@ -113,17 +124,6 @@
       "id": "pokekameshi.com-2026-12-28-qd8818",
       "title": "【シティリーグ】2026/12/28(月)開催分 優勝＆入賞デッキまとめ",
       "url": "https://pokekameshi.com/cityleague20261228/",
-      "source": "ポケカ飯（大会・優勝デッキ）",
-      "sourceReliability": 3,
-      "publishedAt": "2026-12-28",
-      "category": "大会",
-      "officialLabel": null,
-      "isNew": true
-    },
-    {
-      "id": "pokekameshi.com-2026-12-28-5ilvqq",
-      "title": "【シニア】シティリーグ2026/12/28(月)開催分 優勝＆入賞デッキまとめ",
-      "url": "https://pokekameshi.com/cityleague20261228s/",
       "source": "ポケカ飯（大会・優勝デッキ）",
       "sourceReliability": 3,
       "publishedAt": "2026-12-28",
@@ -286,8 +286,8 @@
       "isNew": true
     },
     {
-      "id": "premium.gamepedia.jp-2026-11-29-7di3lz",
-      "title": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付中｜ポケモンカード福袋の予約・発売日・中身",
+      "id": "premium.gamepedia.jp-2026-11-29-414e46",
+      "title": "ポケカ福袋2027はいつから？エディオンの6BOX入り35,800円は抽選受付終了｜ポケモンカード福袋の予約・発売日・中身",
       "url": "https://premium.gamepedia.jp/pokeca/archives/26634",
       "source": "攻略大百科（ポケカ）",
       "sourceReliability": 3,
